@@ -10,3 +10,4 @@ s1 = Student("Karan")
 print(Student.name)  # Accessing class attribute orlike below
 print(s1.college_name)  # Accessing class attribute
 print(s1.name)  # Accessing object attribute
+'''object attribute will override class attribute if both have same name.'''
